@@ -1,14 +1,9 @@
-/* 
-   Стили для макета из файла Снимоццццк.PNG 
-   Особенности: Отрицательный кернинг заголовка, парящая шапка, акцентный баннер.
-*/
-
-/* 1. Сброс и базовые настройки */
+/* 1. Сброс, переменные и базовые настройки */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    -webkit-font-smoothing: antialiased; /* Для более четкого рендеринга шрифтов */
+    -webkit-font-smoothing: antialiased;
 }
 
 body {
@@ -32,7 +27,7 @@ body {
 }
 
 .header {
-    background: #ffffff;
+    background: #fff;
     width: 92%;
     max-width: 1240px;
     height: 80px;
@@ -41,7 +36,7 @@ body {
     align-items: center;
     justify-content: space-between;
     padding: 0 40px;
-    box-shadow: 0px 10px 40px rgba(0, 0, 0, 0.04); /* Мягкая тень как в Figma */
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.04);
 }
 
 .nav-links {
@@ -70,7 +65,7 @@ body {
     text-decoration: none;
     font-size: 15px;
     font-weight: 600;
-    transition: background 0.3s;
+    transition: background 0.3s, transform 0.3s, box-shadow 0.3s;
 }
 
 .btn-black:hover {
@@ -79,17 +74,15 @@ body {
 
 /* 3. Hero секция */
 .hero {
-    padding-top: 240px; /* Отступ с учетом парящей шапки */
+    padding: 240px 24px 0;
     text-align: center;
-    padding-left: 24px;
-    padding-right: 24px;
 }
 
 .hero-title {
     font-size: 80px;
     font-weight: 700;
     line-height: 1.05;
-    letter-spacing: -3.5px; /* Очень важная деталь для "Figma look" */
+    letter-spacing: -3.5px;
     margin-bottom: 28px;
     color: #111;
 }
@@ -157,7 +150,7 @@ body {
 }
 
 .btn-promo {
-    background: #D4FF33; /* Яркий акцент как в Снимоццццк.PNG */
+    background: #D4FF33;
     color: #000;
     border: none;
     padding: 10px 24px;
@@ -169,24 +162,13 @@ body {
     letter-spacing: 0.5px;
 }
 
-/* 6. Адаптивность */
-@media (max-width: 1024px) {
-    .hero-title { font-size: 64px; }
-}
-
-@media (max-width: 768px) {
-    .hero-title { font-size: 44px; letter-spacing: -1.5px; }
-    .nav-links { display: none; }
-    .promo-bar { flex-direction: column; text-align: center; height: auto; padding: 20px; }
-}
-/* Вторая секция */
+/* 6. Вторая секция (Talents) */
 .talents-section {
     max-width: 1240px;
     margin: 80px auto;
     padding: 0 40px;
 }
 
-/* Карточки */
 .cards-container {
     display: flex;
     gap: 20px;
@@ -220,7 +202,7 @@ body {
 .card-info h3 { font-size: 16px; margin-bottom: 2px; }
 .card-info p { font-size: 12px; opacity: 0.8; }
 
-/* Цвета плашек на карточках */
+/* Цвета плашек */
 .card-info.blue { background: #2D63FF; color: #fff; }
 .card-info.white { background: #fff; color: #000; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
 .card-info.mint { background: #47EBBD; color: #000; }
@@ -289,16 +271,10 @@ body {
     color: #000;
 }
 
-/* Адаптив */
-@media (max-width: 1024px) {
-    .content-grid { grid-template-columns: 1fr; }
-    .cards-container { flex-wrap: wrap; }
-    .card { flex: 1 1 45%; }
-}
-/* Третья секция: How It Works */
+/* 7. Третья секция: How It Works */
 .how-it-works {
     padding: 100px 0;
-    background-color: #ffffff;
+    background: #fff;
     text-align: center;
 }
 
@@ -327,13 +303,13 @@ body {
 }
 
 .step-card {
-    background: #F9FAFB; /* Очень светлый серый фон */
+    background: #F9FAFB;
     border-radius: 12px;
     padding: 48px 32px;
     min-height: 400px;
     display: flex;
     flex-direction: column;
-    justify-content: space-between; /* Текст сверху, иконка снизу */
+    justify-content: space-between;
     text-align: left;
     transition: transform 0.3s ease;
 }
@@ -361,26 +337,14 @@ body {
     display: flex;
     align-items: center;
 }
+
 .step-icon img {
-    height: 40px; /* Фиксируем высоту как в макете */
-    width: auto;  /* Ширина подстроится автоматически */
+    height: 40px;
+    width: auto;
     display: block;
 }
-/* Адаптив */
-@media (max-width: 992px) {
-    .steps-grid {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-    .step-card {
-        min-height: auto;
-        padding: 40px;
-    }
-    .section-title {
-        font-size: 36px;
-    }
-}
-/* Секция с отзывом */
+
+/* 8. Секции отзывов (Testimonials) */
 .testimonial {
     padding: 120px 0;
     background-color: #fff;
@@ -392,13 +356,13 @@ body {
     max-width: 1100px;
     width: 100%;
     display: flex;
-    align-items: flex-start; /* Выравнивание по верхнему краю */
-    gap: 60px; /* Расстояние между фото и текстом */
+    align-items: flex-start;
+    gap: 60px;
     padding: 0 40px;
 }
 
 .testimonial-image {
-    flex-shrink: 0; /* Чтобы фото не сжималось */
+    flex-shrink: 0;
 }
 
 .testimonial-image img {
@@ -422,42 +386,139 @@ body {
     position: relative;
 }
 
-/* Стили подписи */
-.author-info {
-    margin-top: 20px;
+.author-info { margin-top: 20px; }
+.author-name { font-size: 18px; font-weight: 600; color: #111; margin-bottom: 4px; }
+.author-role { font-size: 16px; color: #6B7280; }
+
+/* Центрированный отзыв (Aurelien) */
+.testimonial-centered {
+    display: flex;
+    justify-content: center;
+    padding: 100px 20px;
 }
 
-.author-name {
-    font-size: 18px;
-    font-weight: 600;
+.aurelien-box {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    max-width: 900px;
+}
+
+.aurelien-img-main {
+    width: 250px;
+    border-radius: 8px;
+    filter: grayscale(1);
+    transition: 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+}
+
+.aurelien-img-main:hover {
+    filter: grayscale(0);
+    transform: scale(1.05);
+}
+
+.main-quote {
+    font-size: 28px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+.as-seen-divider {
+    text-align: center;
+    color: #888;
+    margin-bottom: 30px;
+}
+
+/* Верхний отзыв в блоке портфолио */
+.testimonial-wrapper {
+    display: flex;
+    align-items: flex-start;
+    gap: 60px;
+    padding: 80px 0;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.testimonial-photo img {
+    width: 200px;
+    height: 240px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.quote-large {
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1.3;
+    margin-bottom: 24px;
     color: #111;
-    margin-bottom: 4px;
 }
 
-.author-role {
-    font-size: 16px;
-    color: #6B7280; /* Серый цвет для должности */
+.author-meta .name { font-weight: 600; font-size: 16px; margin-bottom: 4px; }
+.author-meta .role { color: #6B7280; font-size: 14px; }
+
+/* Отзыв Lauren */
+.testimonial-box {
+    background: #F9FAFB;
+    margin: 0 40px 80px 40px;
+    padding: 60px;
+    border-radius: 4px;
 }
 
-/* Адаптив для мобильных устройств */
-@media (max-width: 768px) {
-    .testimonial-container {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-        gap: 30px;
-    }
-    
-    .quote {
-        font-size: 24px;
-    }
-    
-    .testimonial-image img {
-        width: 200px;
-        height: 200px;
-    }
+.testimonial-box .testimonial-content {
+    display: flex;
+    gap: 40px;
+    max-width: 900px;
 }
-/* Секция Features (Снимок4.PNG) */
+
+.author-img {
+    width: 180px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.testimonial-box .quote {
+    font-size: 24px;
+    line-height: 1.3;
+    margin-bottom: 30px;
+    color: #111;
+}
+
+.meta strong { display: block; font-size: 14px; }
+.meta span { color: #666; font-size: 13px; }
+
+.testimonial-card {
+    background: #F9FAFB;
+    padding: 60px;
+    margin-bottom: 80px;
+    border-radius: 4px;
+}
+
+.testimonial-inner {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.lauren-img {
+    width: 180px;
+    border-radius: 4px;
+}
+
+.quote-text {
+    font-size: 24px;
+    line-height: 1.4;
+    margin-bottom: 25px;
+    color: #111;
+}
+
+.author-credits span { display: block; }
+.author-name-alt { font-weight: 600; font-size: 15px; }
+.author-title-alt { color: #666; font-size: 14px; }
+
+/* 9. Секция Features */
 .features {
     padding: 100px 0;
     background: #fff;
@@ -477,7 +538,6 @@ body {
     position: relative;
 }
 
-/* Сетка карточек */
 .features-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -513,7 +573,6 @@ body {
     line-height: 1.5;
 }
 
-/* Визуальные элементы внутри карточек */
 .feature-visual {
     position: relative;
     height: 100px;
@@ -553,12 +612,7 @@ body {
     color: #111;
 }
 
-/* Адаптив */
-@media (max-width: 768px) {
-    .features-grid { grid-template-columns: 1fr; }
-    .features-title { font-size: 40px; }
-    .feature-card { min-height: auto; padding: 40px; }
-}
+/* 10. Секция Tools */
 .tools-section {
     padding: 100px 0;
     text-align: center;
@@ -567,18 +621,17 @@ body {
 
 .tools-title {
     font-size: 48px;
-    color: #2D63FF; /* Синий цвет как на макете */
+    color: #2D63FF;
     font-weight: 500;
     line-height: 1.2;
     margin-bottom: 50px;
 }
 
-/* Стили вкладок (Tabs) */
 .tabs-container {
     display: flex;
     justify-content: center;
     margin-bottom: 60px;
-    overflow-x: auto; /* Чтобы на мобилках можно было листать */
+    overflow-x: auto;
     padding-bottom: 10px;
 }
 
@@ -603,7 +656,7 @@ body {
 }
 
 .tab.active {
-    background: #111; /* Черный фон для активной кнопки */
+    background: #111;
     color: #fff;
 }
 
@@ -611,7 +664,6 @@ body {
     background: #e0e0e0;
 }
 
-/* Стили картинки с иконками */
 .tools-cloud {
     max-width: 1000px;
     margin: 0 auto;
@@ -624,59 +676,11 @@ body {
     display: block;
 }
 
-/* Адаптив */
-@media (max-width: 768px) {
-    .tools-title {
-        font-size: 32px;
-    }
-    .tabs {
-        gap: 5px;
-    }
-    .tab {
-        padding: 10px 18px;
-        font-size: 13px;
-    }
-}
-/* Отзыв (верхний блок) */
-.testimonial-wrapper {
-    display: flex;
-    align-items: flex-start;
-    gap: 60px;
-    padding: 80px 0;
-    max-width: 1000px;
-    margin: 0 auto;
-}
-
-.testimonial-photo img {
-    width: 200px;
-    height: 240px;
-    border-radius: 12px;
-    object-fit: cover;
-}
-
-.quote-large {
-    font-size: 28px;
-    font-weight: 500;
-    line-height: 1.3;
-    margin-bottom: 24px;
-    color: #111;
-}
-
-.author-meta .name {
-    font-weight: 600;
-    font-size: 16px;
-    margin-bottom: 4px;
-}
-
-.author-meta .role {
-    color: #6B7280;
-    font-size: 14px;
-}
-
-/* Секция Портфолио */
+/* 11. Секция Портфолио & Слайдеры */
 .portfolio {
     padding: 100px 0;
     background-color: #fff;
+    font-family: 'Inter', sans-serif;
 }
 
 .portfolio-header {
@@ -704,181 +708,36 @@ body {
     transform: translateX(10px);
 }
 
-/* Слайдер/Сетка работ */
 .portfolio-slider {
     display: flex;
     gap: 30px;
-    overflow: hidden; /* Обрезаем лишнее по краям */
+    overflow: hidden;
 }
 
-.portfolio-item.main {
-    flex: 2;
-}
+.portfolio-item.main { flex: 2; }
+.portfolio-item.side { flex: 0.5; }
+.portfolio-item img { width: 100%; height: auto; border-radius: 4px; display: block; }
 
-.portfolio-item.side {
-    flex: 0.5;
-}
-
-.portfolio-item img {
-    width: 100%;
-    height: auto;
-    border-radius: 4px; /* У работ почти острые углы */
-    display: block;
-}
-
-/* Адаптив */
-@media (max-width: 768px) {
-    .testimonial-wrapper {
-        flex-direction: column;
-        gap: 30px;
-    }
-    .portfolio-header h2 {
-        font-size: 32px;
-    }
-    .portfolio-slider {
-        flex-direction: column;
-    }
-}
-.portfolio {
-    background: #fff;
-    padding: 60px 0;
-    font-family: 'Inter', sans-serif;
-}
-
-/* Отзыв */
-.testimonial-box {
-    background: #F9FAFB;
-    margin: 0 40px 80px 40px;
-    padding: 60px;
-    border-radius: 4px;
-}
-
-.testimonial-content {
-    display: flex;
-    gap: 40px;
-    max-width: 900px;
-}
-
-.author-img {
-    width: 180px;
-    height: 220px;
-    object-fit: cover;
-    border-radius: 4px;
-}
-
-.quote {
-    font-size: 24px;
-    line-height: 1.3;
-    margin-bottom: 30px;
-    color: #111;
-}
-
-.meta strong { display: block; font-size: 14px; }
-.meta span { color: #666; font-size: 13px; }
-
-/* Заголовок и Стрелка */
-.work-container {
-    padding-left: 40px; /* Отступ слева как у отзыва */
-}
-
+.work-container { padding-left: 40px; }
 .work-header {
     display: flex;
     justify-content: space-between;
-    align-items: flex-end; /* Стрелка на уровне последней строки текста */
+    align-items: flex-end;
     padding-right: 60px;
     margin-bottom: 40px;
 }
 
-.work-header h2 {
-    font-size: 42px;
-    font-weight: 500;
-    line-height: 1.1;
-    margin: 0;
-}
+.work-header h2 { font-size: 42px; font-weight: 500; line-height: 1.1; margin: 0; }
+.next-arrow { font-size: 24px; text-decoration: none; color: #000; padding-bottom: 10px; }
 
-.next-arrow {
-    font-size: 24px;
-    text-decoration: none;
-    color: #000;
-    padding-bottom: 10px;
-}
+.work-slider { display: flex; gap: 40px; overflow: hidden; }
+.slide-main { flex: 0 0 65%; }
+.slide-side { flex: 0 0 35%; }
+.slide-main img, .slide-side img { width: 100%; height: auto; display: block; }
 
-/* Слайдер "Один в один" */
-.work-slider {
-    display: flex;
-    gap: 40px;
-    overflow: hidden; /* Обрезаем вторую картинку по краю экрана */
-}
-
-.slide-main {
-    flex: 0 0 65%; /* Основная картинка занимает 65% ширины */
-}
-
-.slide-side {
-    flex: 0 0 35%; /* Вторая картинка уходит в край */
-}
-
-.slide-main img, .slide-side img {
-    width: 100%;
-    height: auto;
-    display: block;
-}
-
-@media (max-width: 768px) {
-    .testimonial-content { flex-direction: column; }
-    .work-header h2 { font-size: 32px; }
-    .slide-main { flex: 0 0 90%; }
-}
-.portfolio-section {
-    padding: 80px 0;
-    max-width: 1300px;
-    margin: 0 auto;
-}
-
-/* Стили отзыва */
-.testimonial-card {
-    background: #F9FAFB;
-    padding: 60px;
-    margin-bottom: 80px;
-    border-radius: 4px;
-}
-
-.testimonial-inner {
-    display: flex;
-    gap: 40px;
-    align-items: flex-start;
-}
-
-.lauren-img {
-    width: 180px;
-    border-radius: 4px;
-}
-
-.quote-text {
-    font-size: 24px;
-    line-height: 1.4;
-    margin-bottom: 25px;
-    color: #111;
-}
-
-.author-credits span { display: block; }
-.author-name { font-weight: 600; font-size: 15px; }
-.author-title { color: #666; font-size: 14px; }
-
-/* Заголовок со стрелкой */
-.work-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    margin-bottom: 40px;
-    padding-right: 20px;
-}
-
-.section-heading {
-    font-size: 44px;
-    line-height: 1.1;
-    font-weight: 500;
-}
+.portfolio-section { padding: 80px 0; max-width: 1300px; margin: 0 auto; }
+.work-top { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 40px; padding-right: 20px; }
+.section-heading { font-size: 44px; line-height: 1.1; font-weight: 500; }
 
 .slide-arrow {
     background: none;
@@ -888,32 +747,14 @@ body {
     padding: 10px;
     transition: transform 0.3s ease;
 }
-
 .slide-arrow:hover { transform: translateX(8px); }
 
-/* Механика слайдера */
-.slider-container {
-    width: 100%;
-    overflow: hidden; /* Скрываем то, что выходит за пределы сайта */
-}
+.slider-container { width: 100%; overflow: hidden; }
+.slider-track { display: flex; gap: 40px; transition: transform 0.8s cubic-bezier(0.7, 0, 0.3, 1); }
+.work-slide { flex: 0 0 75%; transition: opacity 0.5s ease; }
+.work-slide img { width: 100%; height: auto; display: block; border-radius: 4px; }
 
-.slider-track {
-    display: flex;
-    gap: 40px;
-    transition: transform 0.8s cubic-bezier(0.7, 0, 0.3, 1);
-}
-
-.work-slide {
-    flex: 0 0 75%; /* Основной слайд занимает 75% ширины */
-    transition: opacity 0.5s ease;
-}
-
-.work-slide img {
-    width: 100%;
-    height: auto;
-    display: block;
-    border-radius: 4px;
-}
+/* 12. Physics Grid Section */
 .physics-grid-section {
     padding: 100px 20px;
     background-color: #fff;
@@ -921,17 +762,8 @@ body {
     text-align: center;
 }
 
-.grid-header h1 {
-    font-size: 52px;
-    margin-bottom: 20px;
-    letter-spacing: -1px;
-}
-
-.grid-header p {
-    color: #666;
-    font-size: 18px;
-    margin-bottom: 80px;
-}
+.grid-header h1 { font-size: 52px; margin-bottom: 20px; letter-spacing: -1px; }
+.grid-header p { color: #666; font-size: 18px; margin-bottom: 80px; }
 
 .grid-container {
     display: grid;
@@ -946,24 +778,14 @@ body {
     text-align: left;
     padding: 20px;
     transition: transform 0.2s;
-    cursor: crosshair; /* Как в играх */
+    cursor: crosshair;
     position: relative;
     background: white;
 }
 
-.grid-item h3 {
-    font-size: 22px;
-    margin-bottom: 15px;
-    font-weight: 600;
-}
+.grid-item h3 { font-size: 22px; margin-bottom: 15px; font-weight: 600; }
+.grid-item p { color: #444; line-height: 1.6; font-size: 15px; }
 
-.grid-item p {
-    color: #444;
-    line-height: 1.6;
-    font-size: 15px;
-}
-
-/* Эффект дрожания при наведении (как будто объект нестабилен) */
 .grid-item:hover {
     animation: shake 0.15s infinite ease-in-out;
     color: #ff4500;
@@ -977,7 +799,6 @@ body {
     100% { transform: translate(0,0) rotate(0); }
 }
 
-/* Класс взрыва для JS */
 .explode-out {
     animation: explode-particle 0.8s forwards cubic-bezier(0.5, 0, 0, 1.2);
     pointer-events: none;
@@ -992,52 +813,13 @@ body {
         filter: brightness(10) blur(20px);
     }
 }
-/* Центровка мужика и текста */
-.testimonial-centered {
-    display: flex;
-    justify-content: center;
-    padding: 100px 20px;
-}
 
-.aurelien-box {
-    display: flex;
-    align-items: center;
-    gap: 50px;
-    max-width: 900px;
-}
-
-.aurelien-img-main {
-    width: 250px;
-    border-radius: 8px;
-    filter: grayscale(1); /* Делаем ч/б как на фото */
-    transition: 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-    cursor: pointer;
-}
-
-.aurelien-img-main:hover {
-    filter: grayscale(0);
-    transform: scale(1.05);
-}
-
-.main-quote {
-    font-size: 28px;
-    line-height: 1.3;
-    margin-bottom: 20px;
-    font-weight: 400;
-}
-
-.as-seen-divider {
-    text-align: center;
-    color: #888;
-    margin-bottom: 30px;
-}
-
-/* ПОЛОСКИ КАК НА ФОТО */
+/* 13. Линии разделители и теги */
 .tags-section {
-    border-top: 1.5px solid #000; /* Верхняя линия */
-    border-bottom: 1.5px solid #000; /* Нижняя линия */
+    border-top: 1.5px solid #000;
+    border-bottom: 1.5px solid #000;
     padding: 60px 0;
-    margin: 0 40px; /* Отступы по бокам для линий */
+    margin: 0 40px;
 }
 
 .tags-wrapper {
@@ -1049,13 +831,11 @@ body {
     margin: 0 auto;
 }
 
-.tag {
-    font-size: 22px;
-    font-weight: 500;
-    transition: 0.3s;
-}
+.tag { font-size: 22px; font-weight: 500; transition: 0.3s; }
+
+/* 14. Синяя CTA Секция */
 .blue-cta-section {
-    background-color: #2463FF; /* Тот самый синий */
+    background-color: #2463FF;
     padding: 100px 20px;
     text-align: center;
     color: white;
@@ -1074,52 +854,29 @@ body {
 }
 
 .team-img {
-    width: 180px; /* Размер как на фото */
+    width: 180px;
     filter: drop-shadow(0 10px 20px rgba(0,0,0,0.1));
 }
 
-.blue-cta-section h1 {
-    font-size: 48px;
-    font-weight: 500;
-    line-height: 1.2;
-    margin-bottom: 25px;
-}
+.blue-cta-section h1 { font-size: 48px; font-weight: 500; line-height: 1.2; margin-bottom: 25px; }
+.cta-subtext { font-size: 18px; opacity: 0.9; margin-bottom: 40px; line-height: 1.5; }
+.cta-buttons { display: flex; justify-content: center; gap: 20px; }
 
-.cta-subtext {
-    font-size: 18px;
-    opacity: 0.9;
-    margin-bottom: 40px;
-    line-height: 1.5;
-}
-
-.cta-buttons {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-}
-
-.btn-black, .btn-white {
+.btn-white {
     padding: 18px 35px;
     border-radius: 8px;
     font-weight: 600;
     text-decoration: none;
     transition: all 0.3s;
-}
-
-.btn-black {
-    background: #111;
-    color: white;
-}
-
-.btn-white {
     background: white;
     color: #111;
     border: 1px solid white;
 }
 
-/* Эффект при наведении на кнопки */
-.btn-black:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+.blue-cta-section .btn-black:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
 .btn-white:hover { background: transparent; color: white; transform: translateY(-5px); }
+
+/* 15. Подвал (Footer) */
 .main-footer {
     background-color: #0d0d0d;
     color: #fff;
@@ -1134,12 +891,7 @@ body {
     margin-bottom: 80px;
 }
 
-.footer-logo {
-    font-size: 36px;
-    font-weight: 500;
-    line-height: 1.1;
-    letter-spacing: -1px;
-}
+.footer-logo { font-size: 36px; font-weight: 500; line-height: 1.1; letter-spacing: -1px; }
 
 .footer-cta-btn {
     background: white;
@@ -1163,21 +915,9 @@ body {
     margin-bottom: 100px;
 }
 
-.footer-column h4 {
-    color: #666;
-    font-size: 14px;
-    text-transform: uppercase;
-    margin-bottom: 25px;
-}
-
-.footer-column ul {
-    list-style: none;
-    padding: 0;
-}
-
-.footer-column ul li {
-    margin-bottom: 12px;
-}
+.footer-column h4 { color: #666; font-size: 14px; text-transform: uppercase; margin-bottom: 25px; }
+.footer-column ul { list-style: none; padding: 0; }
+.footer-column ul li { margin-bottom: 12px; }
 
 .footer-column ul li a {
     color: #fff;
@@ -1189,8 +929,8 @@ body {
 
 .footer-column ul li a:hover {
     opacity: 1;
-    padding-left: 5px; /* Небольшой сдвиг вправо */
-    color: #2463FF; /* Твой фирменный синий */
+    padding-left: 5px;
+    color: #2463FF;
 }
 
 .footer-bottom {
@@ -1202,10 +942,524 @@ body {
     color: #555;
 }
 
-.legal-links a {
-    color: #555;
-    text-decoration: none;
-    margin-left: 20px;
+.legal-links a { color: #555; text-decoration: none; margin-left: 20px; }
+.legal-links a:hover { color: #fff; }
+
+
+/* ==========================================================================
+   16. ГЛУБОКАЯ АДАПТИВНОСТЬ ПОД ТЕЛЕФОНЫ И ПЛАНШЕТЫ
+   ========================================================================== */
+
+/* Планшетная адаптация */
+@media (max-width: 1024px) {
+    .hero-title { font-size: 64px; }
+    .content-grid { grid-template-columns: 1fr; gap: 40px; }
+    .cards-container { flex-wrap: wrap; }
+    .card { flex: 1 1 45%; }
+    .grid-container { grid-template-columns: repeat(2, 1fr); gap: 30px; }
 }
 
-.legal-links a:hover { color: #fff; }
+/* Мобильная адаптация для стандартных экранов */
+@media (max-width: 768px) {
+    /* Базовые отступы секций */
+    .talents-section, .how-it-works, .features, .tools-section, .portfolio, .physics-grid-section, .testimonial {
+        padding: 60px 16px !important;
+        margin: 20px auto !important;
+    }
+
+    /* Мобильный хедер */
+    .header-wrapper { top: 12px; }
+    .header { height: 64px; padding: 0 20px; width: 94%; }
+    .nav-links { display: none; } /* Скрываем десктопное меню */
+    .btn-black { padding: 10px 20px; font-size: 14px; }
+
+    /* Hero мобильный */
+    .hero { padding: 150px 16px 0; }
+    .hero-title { font-size: 42px; letter-spacing: -1.5px; line-height: 1.1; margin-bottom: 20px; }
+    .hero-subtitle { font-size: 17px; margin-bottom: 36px; }
+    
+    /* Вертикальное расположение кнопок действий */
+    .actions { flex-direction: column; gap: 16px; width: 100%; max-width: 320px; margin: 0 auto; }
+    .btn-outline { width: 100%; text-align: center; padding: 14px; font-size: 16px; }
+
+    /* Промо-бар */
+    .promo-bar { flex-direction: column; text-align: center; height: auto; padding: 16px; gap: 8px; font-size: 13px; }
+    .btn-promo { width: 100%; max-width: 280px; }
+
+    /* Карточки талантов */
+    .cards-container { flex-direction: column; gap: 16px; margin-bottom: 40px; }
+    .card { height: 320px; }
+    .main-text h2, .side-text .lime-text { font-size: 36px; margin-bottom: 20px; text-align: center; }
+    .benefits { flex-direction: column; gap: 16px; padding-top: 24px; }
+
+    /* Пошаговая секция */
+    .steps-grid { grid-template-columns: 1fr; gap: 16px; }
+    .step-card { min-height: auto; padding: 32px 24px; }
+    .section-title { font-size: 32px; }
+    .section-subtitle { margin-bottom: 40px; }
+
+    /* Мобильные отзывы */
+    .testimonial-container, .testimonial-wrapper, .testimonial-content, .testimonial-inner, .aurelien-box { 
+        flex-direction: column; 
+        align-items: center; 
+        text-align: center; 
+        gap: 24px; 
+        padding: 0;
+    }
+    .testimonial-box { margin: 0 0 40px 0; padding: 32px 20px; }
+    .testimonial-box .testimonial-content { flex-direction: column; align-items: center; }
+    .quote, .quote-large, .quote-text, .main-quote { font-size: 20px; line-height: 1.4; text-align: center; margin-bottom: 20px; }
+    .testimonial-image img, .testimonial-photo img, .author-img, .lauren-img, .aurelien-img-main { 
+        width: 140px; 
+        height: 140px; 
+        border-radius: 50%; /* Делаем круглыми аватарки для красоты на мобилках */
+    }
+    .aurelien-img-main { width: 160px; height: 160px; }
+
+    /* Сетка фичей */
+    .features-grid { grid-template-columns: 1fr; gap: 16px; margin-top: 32px; }
+    .features-title { font-size: 32px; }
+    .feature-card { min-height: auto; padding: 32px 20px; }
+    .feature-info h3 { font-size: 24px; }
+    .feature-info p { max-width: 100%; font-size: 16px; }
+
+    /* Секция инструментов */
+    .tools-title { font-size: 28px; margin-bottom: 32px; }
+    .tabs-container { justify-content: flex-start; padding-left: 16px; margin-bottom: 32px; }
+    .tab { padding: 10px 20px; font-size: 13px; }
+
+    /* Портфолио */
+    .portfolio-header, .work-header, .work-top { flex-direction: column; align-items: center; text-align: center; gap: 16px; padding: 0; margin-bottom: 32px; }
+    .portfolio-header h2, .work-header h2, .section-heading { font-size: 28px; }
+    .portfolio-slider, .work-slider, .slider-track { flex-direction: column; gap: 16px; }
+    .slide-main, .slide-side, .work-slide { flex: 0 0 100%; width: 100%; }
+    .work-container { padding-left: 0; }
+    .next-arrow, .slide-arrow { display: none; } /* Скрываем стрелки, так как на телефонах блоки идут вертикально */
+
+    /* Физическая сетка */
+    .grid-container { grid-template-columns: 1fr; gap: 20px; }
+    .grid-header h1 { font-size: 32px; }
+    .grid-header p { margin-bottom: 40px; font-size: 16px; }
+    .grid-item { padding: 12px; text-align: center; }
+    .grid-item:hover { animation: none; color: inherit; } /* Выключаем дрожание для тач-экранов */
+
+    /* Линии и теги */
+    .tags-section { margin: 0 16px; padding: 40px 0; }
+    .tags-wrapper { gap: 16px 24px; }
+    .tag { font-size: 16px; }
+
+    /* Синяя СТА секция */
+    .blue-cta-section { margin: 20px 16px; padding: 60px 20px; }
+    .blue-cta-section h1 { font-size: 32px; }
+    .cta-subtext { font-size: 16px; margin-bottom: 32px; }
+    .cta-buttons { flex-direction: column; width: 100%; gap: 12px; }
+    .btn-white, .blue-cta-section .btn-black { width: 100%; display: block; text-align: center; padding: 16px; }
+
+    /* Мобильный подвал */
+    .main-footer { padding: 60px 16px 80px; } /* Доп отступ снизу под промо-бар */
+    .footer-top { flex-direction: column; align-items: center; gap: 24px; text-align: center; margin-bottom: 48px; }
+    .footer-grid { grid-template-columns: 1fr; gap: 32px; text-align: center; margin-bottom: 48px; }
+    .footer-column h4 { margin-bottom: 16px; }
+    .footer-bottom { flex-direction: column; align-items: center; gap: 16px; text-align: center; }
+    .legal-links { display: flex; flex-direction: column; gap: 12px; margin-top: 8px; }
+    .legal-links a { margin: 0; }
+}
+
+/* Оптимизация для ультра-маленьких экранов (iPhone SE и аналоги) */
+@media (max-width: 375px) {
+    .hero-title { font-size: 34px; }
+    .section-title, .main-text h2, .side-text .lime-text, .features-title { font-size: 26px; }
+    .header { width: 96%; padding: 0 12px; }
+}
+/* ==========================================================================
+   2. ИСПРАВЛЕННАЯ ШАПКА (Header) - Теперь всё в одну линию и на своих местах
+   ========================================================================== */
+.header-wrapper {
+    position: fixed;
+    top: 24px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    z-index: 1000;
+    padding: 0 24px; /* Защита от прилипания к краям на средних экранах */
+}
+
+.header {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px); /* Эффект матового стекла */
+    -webkit-backdrop-filter: blur(12px);
+    width: 100%;
+    max-width: 1200px; /* Жесткий лимит ширины, чтобы не разъезжалось */
+    height: 72px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Распределяет: лого слева, меню в центре, кнопка справа */
+    padding: 0 24px;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    box-shadow: 0 12px 34px rgba(0, 0, 0, 0.03);
+}
+
+/* Элемент логотипа (серый квадрат на скрине) */
+.header .logo, 
+.header > div:first-child { 
+    display: flex;
+    align-items: center;
+    font-weight: 700;
+    font-size: 20px;
+    color: #111;
+    min-width: 120px; /* Чтобы меню не наезжало на логотип */
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 32px;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #4B5563;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+    white-space: nowrap; /* Запрещаем ссылкам переноситься на вторую строку */
+}
+
+.nav-links a:hover {
+    color: #000;
+}
+
+/* Контейнер для правой части шапки, чтобы кнопка не улетала */
+.header-right {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    min-width: 120px;
+}
+
+.btn-black {
+    background: #111;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-black:hover {
+    background: #222;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+
+/* ==========================================================================
+   3. ИСПРАВЛЕННАЯ HERO СЕКЦИЯ - Идеальное центрирование
+   ========================================================================== */
+.hero {
+    padding: 180px 24px 80px; /* Уменьшили верхний отступ, чтобы не скроллить пустоту */
+    max-width: 1000px; /* Ограничиваем ширину текста, чтобы он читался дорого */
+    margin: 0 auto; /* Магия центрирования всего блока на больших мониторах */
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-title {
+    font-size: 68px; /* Чуть уменьшили десктопный размер, чтобы смотрелось аккуратнее */
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -2.5px;
+    margin-bottom: 24px;
+    color: #111;
+    max-width: 850px; /* Строки заголовка будут ломаться красиво */
+}
+
+.hero-subtitle {
+    font-size: 19px;
+    color: #6B7280;
+    max-width: 640px; /* Текст не растягивается "колбасой" во весь экран */
+    margin: 0 auto 40px;
+    line-height: 1.6;
+}
+
+
+/* ==========================================================================
+   4. ИСПРАВЛЕННЫЕ КНОПКИ ДЕЙСТВИЙ - Выравнивание по одной линии
+   ========================================================================== */
+.actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.btn-outline {
+    background: #fff;
+    border: 1px solid #E5E7EB;
+    padding: 14px 28px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #111;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-outline:hover {
+    border-color: #111;
+    background: #F9FAFB;
+}
+
+.link-secondary {
+    font-size: 15px;
+    color: #111;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 14px 20px;
+    transition: opacity 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+}
+
+.link-secondary:hover {
+    opacity: 0.7;
+}
+/* ==========================================================================
+   БАЗОВЫЕ СТИЛИ ДЛЯ ДЕСКТОПА (Общие исправления)
+   ========================================================================== */
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    padding-bottom: 120px; /* Защита: контент снизу не перекрывается плашкой */
+}
+
+/* Центрируем шапку на больших экранах */
+.header-wrapper {
+    position: fixed;
+    top: 24px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    z-index: 1000;
+    padding: 0 20px;
+}
+
+.header {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    width: 100%;
+    max-width: 1200px;
+    height: 72px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 24px;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    box-shadow: 0 12px 34px rgba(0, 0, 0, 0.03);
+    position: relative;
+}
+
+/* Кнопка бургер-меню (по умолчанию скрыта на ПК) */
+.burger-menu {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 24px;
+    height: 18px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    z-index: 1001;
+}
+
+.burger-menu span {
+    width: 100%;
+    height: 2px;
+    background-color: #111;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+/* Анимация превращения бургера в крестик при активации */
+.burger-menu.active span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+.burger-menu.active span:nth-child(2) {
+    opacity: 0;
+}
+.burger-menu.active span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+.header-menu {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 32px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #4B5563;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: #000;
+}
+
+
+/* ==========================================================================
+   АДАПТИВ СТИЛИ ДЛЯ МОБИЛЬНЫХ УСТРОЙСТВ (max-width: 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+    
+    /* 1. ПОКАЗЫВАЕМ БУРГЕР-КНОПКУ */
+    .burger-menu {
+        display: flex;
+    }
+
+    /* 2. ПРЕВРАЩАЕМ МЕНЮ В ВЫПЛЫВАЮЩУЮ ШТОРКУ */
+    .header-menu {
+        position: absolute;
+        top: 85px;
+        left: 0;
+        width: 100%;
+        background: #ffffff;
+        border-radius: 16px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        border: 1px solid rgba(0, 0, 0, 0.05);
+        padding: 24px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+        
+        /* Скрываем по умолчанию для плавной анимации */
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-10px);
+        transition: all 0.3s ease;
+    }
+
+    /* Класс, который будет добавляться через JavaScript при клике */
+    .header-menu.active {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+    }
+
+    .nav-links a {
+        font-size: 16px;
+        display: block;
+        padding: 8px 0;
+    }
+
+    /* Правая кнопка в мобильном меню ложится во всю ширину */
+    .header-right {
+        display: none; /* Скрываем дублирующую десктопную кнопку из потока */
+    }
+    
+    .header-menu .btn-black {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* 3. УМЕНЬШАЕМ ШРИФТЫ ГЛАВНОГО ЗАГОЛОВКА */
+    .hero {
+        padding: 130px 16px 60px; /* Чуть подняли на мобилках */
+    }
+
+    .hero-title {
+        font-size: 32px !important; /* Уменьшили огромные буквы, теперь помещается идеально */
+        line-height: 1.2 !important;
+        letter-spacing: -1px !important;
+        margin-bottom: 16px;
+    }
+
+    .hero-subtitle {
+        font-size: 15px !important;
+        line-height: 1.5 !important;
+        color: #6B7280;
+        padding: 0 8px;
+    }
+
+    .actions {
+        flex-direction: column; /* Кнопки встают друг под друга на мобилке */
+        gap: 12px;
+        width: 100%;
+    }
+
+    .btn-outline, .link-secondary {
+        width: 100%;
+        justify-content: center;
+        box-sizing: border-box;
+    }
+
+    /* 4. ФИКСИРУЕМ НИЖНИЙ ПРОМО-БАННЕР */
+    .promo-bar {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background: #000;
+        color: #fff;
+        padding: 12px 16px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        text-align: center;
+        z-index: 2000;
+    }
+
+    .promo-bar span {
+        font-size: 11px;
+        line-height: 1.3;
+    }
+
+    .btn-promo {
+        width: 100%;
+        max-width: 280px;
+        padding: 8px 0;
+        font-size: 12px;
+    }
+}

@@ -5,42 +5,47 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hire Your Team — Landing Page</title>
     
-    <!-- Подключаем шрифт Inter для соответствия макету -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     
-    <!-- Подключаем твой внешний файл стилей -->
     <link rel="stylesheet" href="main.css">
 </head>
 <body>
 
-    <!-- Шапка сайта -->
     <div class="header-wrapper">
         <header class="header">
             <div class="logo">
-                <!-- Сюда можно вставить <img> с логотипом -->
                 <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <rect width="40" height="40" rx="8" fill="#F3F4F6"/>
                 </svg>
             </div>
             
-            <ul class="nav-links">
-                <li><a href="#">Talents</a></li>
-                <li><a href="#">Showcase</a></li>
-                <li><a href="#">Pricing</a></li>
-                <li><a href="#">Resources ▾</a></li>
-            </ul>
+            <button class="burger-menu" id="burgerBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
             
-            <a href="#" class="btn-black">Book a Call</a>
+            <div class="header-menu" id="headerMenu">
+                <ul class="nav-links">
+                    <li><a href="#">Talents</a></li>
+                    <li><a href="#">Showcase</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">Resources ▾</a></li>
+                </ul>
+            </div>
+
+            <div class="header-right">
+                <a href="#" class="btn-black">Book a Call</a>
+            </div>
         </header>
     </div>
 
-    <!-- Главная секция (Hero) -->
     <main>
         <section class="hero">
             <h1 class="hero-title">
-                Hire Your Whole Design & <br> Dev Team With a Few Clicks
+                Hire Your Whole Design & Dev Team With a Few Clicks
             </h1>
             
             <p class="hero-subtitle">
@@ -52,408 +57,392 @@
                 <a href="#" class="link-secondary">See Previous Work</a>
             </div>
         </section>
+
+        <section class="talents-section">
+            <div class="cards-container">
+                <div class="card">
+                    <img src="img/valera1.png" alt="Joshua B.">
+                    <div class="card-info blue">
+                        <h3>Joshua B.</h3>
+                        <p>UI/UX Designer</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="img/valera2.png" alt="Zeke S.">
+                    <div class="card-info white">
+                        <h3>Zeke S.</h3>
+                        <p>Webflow Developer</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="img/valera3.png" alt="Russel W.">
+                    <div class="card-info mint">
+                        <h3>Russel W.</h3>
+                        <p>Graphic Designer</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="img/valera4.png" alt="Kristian L.">
+                    <div class="card-info lime">
+                        <h3>Kristian L.</h3>
+                        <p>Wordpress Developer</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-grid">
+                <div class="main-text">
+                    <h2>Frustrated About Unreliable Freelancers, But Don’t Have the Budget for an In-House</h2>
+                    <div class="description">
+                        <p>There are more than enough places to find remote or in-house staff these days. However, finding the good ones is often time-consuming, nerve-racking, and expensive, especially when you need them now!</p>
+                        <p class="lucky">Lucky you, we can fix that.</p>
+                    </div>
+                </div>
+                <div class="side-text">
+                    <h2 class="lime-text">Designer? Developer?</h2>
+                </div>
+            </div>
+
+            <div class="benefits">
+                <div class="benefit-item">
+                    <span class="check">✓</span> No Endless Profile Scrolling
+                </div>
+                <div class="benefit-item">
+                    <span class="check">✓</span> No Draining Interviews
+                </div>
+                <div class="benefit-item">
+                    <span class="check">✓</span> No Recruiting Fees
+                </div>
+            </div>
+        </section>
+
+        <section class="how-it-works">
+            <div class="container">
+                <h2 class="section-title">The Quickest Way To Onboard Talent To Your Team</h2>
+                <p class="section-subtitle">
+                    Growmodo is a design & development subscription that takes the pain out of hiring creatives for your business.
+                </p>
+
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Subscribe</h3>
+                            <p>to a plan & request your first project or task.</p>
+                        </div>
+                        <div class="step-icon">
+                            <img src="img/ico1.png" alt="Subscribe Icon">
+                        </div>
+                    </div>
+
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Get matched</h3>
+                            <p>with a vetted designer or developer.</p>
+                        </div>
+                        <div class="step-icon">
+                            <img src="img/ico2.png" alt="Match Icon">
+                        </div>
+                    </div>
+
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Receive</h3>
+                            <p>a project update or finished task within 24-48 hrs.</p>
+                        </div>
+                        <div class="step-icon">
+                            <img src="img/ico3.png" alt="Receive Icon">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonial">
+            <div class="testimonial-container">
+                <div class="testimonial-image">
+                    <img src="img/valera6.png" alt="Gaute Remen">
+                </div>
+                <div class="testimonial-content">
+                    <p class="quote">
+                        “I have been working with Growmodo for nearly two years now. With their keen eye for design, development skills, and expert project management, I have managed to serve a lot more clients than I would without them.”
+                    </p>
+                    <div class="author-info">
+                        <p class="author-name">Gaute Remen</p>
+                        <p class="author-role">Tech Lead, Synlighet</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <h2 class="features-title">
+                    Creative Talent Recruiting Made <span class="accent-blue">~~ Super</span> Simple
+                </h2>
+                <p class="features-subtitle">
+                    We work as an extension of your in-house team and assemble the right team members for every task and project.
+                </p>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-info">
+                            <h3>Fast Hiring in 24-48 Hrs</h3>
+                            <p>Add an additional team member with a click of a button.</p>
+                        </div>
+                        <div class="feature-visual">
+                            <div class="avatars">
+                                <img src="img/valera7.png" alt="Avatar">
+                                <img src="img/valera8.png" alt="Avatar">
+                                <img src="img/valera9.png" alt="Avatar">
+                            </div>
+                            <div class="icon-bottom">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-info">
+                            <h3>Rigorously Vetted Experts</h3>
+                            <p>We find, manage & keep training the best talents we can find.</p>
+                        </div>
+                        <div class="feature-visual">
+                            <div class="rating-badge">
+                                <img src="img/valeraotsiv.png" alt="Expert">
+                            </div>
+                            <div class="icon-bottom">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-info">
+                            <h3>Fully-Managed Teams</h3>
+                            <p>Your dedicated PM matches you with the right team members.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-info">
+                            <h3>Daily Progress Reports</h3>
+                            <p>Stay in the loop on everything we worked on and completed for you.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="tools-section">
+            <div class="container">
+                <h2 class="tools-title">
+                    Build Whatever You Want, With the Tools You Love
+                </h2>
+
+                <div class="tabs-container">
+                    <div class="tabs">
+                        <button class="tab">Ecommerce Stores</button>
+                        <button class="tab active">Websites</button>
+                        <button class="tab">UI Designs</button>
+                        <button class="tab">Funnels</button>
+                        <button class="tab">Automations</button>
+                        <button class="tab">Portal</button>
+                    </div>
+                </div>
+
+                <div class="tools-cloud">
+                    <img src="img/IMAGE.png" alt="Tools Cloud" class="tools-img">
+                </div>
+            </div>
+        </section>
+
+        <section class="portfolio-section">
+            <div class="testimonial-card">
+                <div class="testimonial-inner">
+                    <img src="img/valeraX.png" alt="Lauren Gilmore" class="lauren-img">
+                    <div class="testimonial-info">
+                        <p class="quote-text">”We’re extremely happy with Growmodo. Our project manager has been exceptional. She’s always very prompt with replies and communicating how things are going.”</p>
+                        <div class="author-credits">
+                            <span class="author-name">Lauren Gilmore</span>
+                            <span class="author-title">VP Media, Hyperfocal</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-showcase">
+                <div class="work-top">
+                    <h2 class="section-heading">Selected Work From Our Talents</h2>
+                    <button id="nextWork" class="slide-arrow">→</button>
+                </div>
+
+                <div class="slider-container">
+                    <div class="slider-track" id="workSlider">
+                        <div class="work-slide active">
+                            <img src="img/kartinka1.png" alt="Work Sample 1">
+                        </div>
+                        <div class="work-slide">
+                            <img src="img/kartinka.png" alt="Work Sample 2">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="physics-grid-section">
+            <div class="grid-header">
+                <h1>What You Get From Growmodo</h1>
+                <p>Meet your new team members minus the Recruiting, HR, Operations, and Admin work.</p>
+            </div>
+
+            <div class="grid-container" id="physicsGrid">
+                <div class="grid-item">
+                    <h3>Scalable Workforce</h3>
+                    <p>Add a new team member to your projects whenever you need more hands. We make sure the additional designer or developer will be briefed on your brand and work preferences upfront.</p>
+                </div>
+                <div class="grid-item">
+                    <h3>Fully-Managed Team</h3>
+                    <p>With more team members, there come more responsibilities, there can make your working day more complex. We take care of replacing staff dropouts, skill training, team happiness, and health benefits.</p>
+                </div>
+                <div class="grid-item">
+                    <h3>Dedicated Project Manager</h3>
+                    <p>To move projects to completion faster, you will need a person who knows your business and project requirements. Your PM briefs the talent and delivers the work.</p>
+                </div>
+                <div class="grid-item">
+                    <h3>Flexible Skill-Matching</h3>
+                    <p>Your projects and your needs for specific skills will change, but it takes too long to hire or train your in-house team members if you need to get things done fast.</p>
+                </div>
+                <div class="grid-item">
+                    <h3>No Learning Curve</h3>
+                    <p>We want to make delegating work feel as natural as possible to you. That’s why we manage all your tasks and projects within Asana and don’t let you learn a new platform.</p>
+                </div>
+                <div class="grid-item">
+                    <h3>Quick Communication</h3>
+                    <p>Send feedback or questions via text messages or screen-recording videos in a few minutes, so you don’t get stuck writing essay-long briefings.</p>
+                </div>
+                <div class="grid-item">
+                    <h3>Trained for Efficiency</h3>
+                    <p>We are passionate about constantly improving our processes and how our talents complete tasks. With checklists & guidelines based on best practices, we reduce errors and improve turnaround times.</p>
+                </div>
+                <div class="grid-item">
+                    <h3>Predictable Pricing</h3>
+                    <p>Forget salary negotiations and paid vacations. We even skip the setup and recruiting fees for you. You pay a fixed monthly rate for every additional talent without any long-term commitment.</p>
+                </div>
+                <div class="grid-item">
+                    <h3>IP & Data Security</h3>
+                    <p>Working with a global workforce requires an extra layer of protection. We use the necessary tools in the background to make sure your sites are safe against hackers and spam.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonial-centered">
+            <div class="aurelien-box">
+                <img src="img/valera11.png" alt="Aurelien Amacker" class="aurelien-img-main">
+                <div class="aurelien-text">
+                    <p class="main-quote">“Before finding Growmodo we were struggling to find good designers. With their service, we now have a dedicated team of designers that creates all our page designs, and the cost is very affordable.”</p>
+                    <div class="aurelien-meta">
+                        <strong>Aurelien Amacker</strong><br>
+                        <span>CEO, Systeme</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="as-seen-divider">As seen on:</div>
+
+        <section class="tags-section">
+            <div class="tags-wrapper">
+                <span class="tag">Graphic Designer</span>
+                <span class="tag">Webflow Developer</span>
+                <span class="tag">No-Code Apps</span>
+                <span class="tag">UI Designs</span>
+                <span class="tag">Portals</span>
+                <span class="tag">Funnels</span>
+                <span class="tag">Shopify Developer</span>
+                <span class="tag">Automations</span>
+                <span class="tag">WordPress Developer</span>
+                <span class="tag">Websites</span>
+            </div>
+        </section>
+
+        <section class="blue-cta-section" id="parallaxBanner">
+            <div class="cta-content">
+                <div class="team-avatars">
+                    <img src="img/mnogo_valer.png" alt="Our Team" class="team-img">
+                </div>
+                <h1>Scale Your Design & Dev Operations Without The Complexity</h1>
+                <p class="cta-subtext">Why would you chase random freelancers if you could have your own creative dream team today?</p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn-black">Book a Discovery Call</a>
+                    <a href="#" class="btn-white">Pricing Plans</a>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <!-- Нижний промо-баннер -->
+    <footer class="main-footer">
+        <div class="footer-top">
+            <h2 class="footer-logo">Recruiting & Delivery Platform for Top Remote Talent</h2>
+            <a href="#" class="footer-cta-btn">Book a Discovery Call</a>
+        </div>
+
+        <div class="footer-grid">
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Talents</a></li>
+                    <li><a href="#">Showcase</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Guides</a></li>
+                    <li><a href="#">Products</a></li>
+                    <li><a href="#">Scope of work</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Follow Us</h4>
+                <ul class="social-links">
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Twitter</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2022 Growmodo. All Rights Reserved.</p>
+            <div class="legal-links">
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Cookie Policy</a>
+                <a href="#">Data Preferences</a>
+                <a href="#">Imprint</a>
+            </div>
+        </div>
+    </footer>
+
     <div class="promo-bar">
         <span>Want the Secret Sauce of High-Performing Websites? Get 150+ Editable Website Cheatsheets</span>
         <button class="btn-promo">GET 50% OFF NOW</button>
     </div>
-<section class="talents-section">
-    <!-- Сетка карточек -->
-    <div class="cards-container">
-        <div class="card">
-            <img src="img/valera1.png" alt="Joshua B.">
-            <div class="card-info blue">
-                <h3>Joshua B.</h3>
-                <p>UI/UX Designer</p>
-            </div>
-        </div>
-        <div class="card">
-            <img src="img/valera2.png" alt="Zeke S.">
-            <div class="card-info white">
-                <h3>Zeke S.</h3>
-                <p>Webflow Developer</p>
-            </div>
-        </div>
-        <div class="card">
-            <img src="img/valera3.png" alt="Russel W.">
-            <div class="card-info mint">
-                <h3>Russel W.</h3>
-                <p>Graphic Designer</p>
-            </div>
-        </div>
-        <div class="card">
-            <img src="img/valera4.png" alt="Kristian L.">
-            <div class="card-info lime">
-                <h3>Kristian L.</h3>
-                <p>Wordpress Developer</p>
-            </div>
-        </div>
-    </div>
+    <div style="text-align: center; margin: 40px 0; position: relative; z-index: 10;">
+    <button id="chaosBtn" style="background: #ef4444; color: white; border: none; padding: 14px 28px; font-size: 16px; font-weight: bold; border-radius: 12px; cursor: pointer; box-shadow: 0 4px 14px rgba(239, 68, 68, 0.4); transition: transform 0.2s;">
+        💥 Включить гравитацию (Сломать сайт)
+    </button>
+</div>
 
-    <!-- Текстовый блок -->
-    <div class="content-grid">
-        <div class="main-text">
-            <h2>Frustrated About Unreliable Freelancers, But Don’t Have the Budget for an In-House</h2>
-            <div class="description">
-                <p>There are more than enough places to find remote or in-house staff these days. However, finding the good ones is often time-consuming, nerve-racking, and expensive, especially when you need them now!</p>
-                <p class="lucky">Lucky you, we can fix that.</p>
-            </div>
-        </div>
-        <div class="side-text">
-            <h2 class="lime-text">Designer? <br> Developer?</h2>
-        </div>
-    </div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
 
-    <!-- Преимущества -->
-    <div class="benefits">
-        <div class="benefit-item">
-            <span class="check">✓</span> No Endless Profile Scrolling
-        </div>
-        <div class="benefit-item">
-            <span class="check">✓</span> No Draining Interviews
-        </div>
-        <div class="benefit-item">
-            <span class="check">✓</span> No Recruiting Fees
-        </div>
-    </div>
-</section>
-<section class="how-it-works">
-    <div class="container">
-        <h2 class="section-title">The Quickest Way To Onboard <br> Talent To Your Team</h2>
-        <p class="section-subtitle">
-            Growmodo is a design & development subscription that <br> 
-            takes the pain out of hiring creatives for your business.
-        </p>
-
-        <div class="steps-grid">
-            <div class="step-card">
-                <div class="step-content">
-                    <h3>Subscribe</h3>
-                    <p>to a plan & request your first project or task.</p>
-                </div>
-                <div class="step-icon">
-                    <img src="img/ico1.png" alt="Subscribe Icon">
-                </div>
-            </div>
-
-            <div class="step-card">
-                <div class="step-content">
-                    <h3>Get matched</h3>
-                    <p>with a vetted designer or developer.</p>
-                </div>
-                <div class="step-icon">
-                    <img src="img/ico2.png" alt="Match Icon">
-                </div>
-            </div>
-
-            <div class="step-card">
-                <div class="step-content">
-                    <h3>Receive</h3>
-                    <p>a project update or finished task within 24-48 hrs.</p>
-                </div>
-                <div class="step-icon">
-                    <img src="img/ico3.png" alt="Receive Icon">
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-<section class="testimonial">
-    <div class="testimonial-container">
-        <!-- Фотография -->
-        <div class="testimonial-image">
-            <img src="img/valera6.png" alt="Gaute Remen">
-        </div>
-        
-        <!-- Текст отзыва -->
-        <div class="testimonial-content">
-            <p class="quote">
-                “I have been working with Growmodo for nearly two years now. With their keen eye for design, development skills, and expert project management, I have managed to serve a lot more clients than I would without them.”
-            </p>
-            <div class="author-info">
-                <p class="author-name">Gaute Remen</p>
-                <p class="author-role">Tech Lead, Synlighet</p>
-            </div>
-        </div>
-    </div>
-</section>
-<section class="features">
-    <div class="container">
-        <h2 class="features-title">
-            Creative Talent <br> Recruiting <br>
-            Made <span class="accent-blue">~~ Super</span> Simple
-        </h2>
-        <p class="features-subtitle">
-            We work as an extension of your in-house team and assemble <br>
-            the right team members for every task and project.
-        </p>
-
-        <div class="features-grid">
-            <!-- Card 1 -->
-            <div class="feature-card">
-                <div class="feature-info">
-                    <h3>Fast Hiring in <br> 24-48 Hrs</h3>
-                    <p>Add an additional team member with a click of a button.</p>
-                </div>
-                <div class="feature-visual">
-                    <div class="avatars">
-                        <img src="img/valera7.png" alt="Avatar">
-                        <img src="img/valera8.png" alt="Avatar">
-                        <img src="img/valera9.png" alt="Avatar">
-                    </div>
-                    <div class="icon-bottom">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
-                        </svg>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Card 2 -->
-            <div class="feature-card">
-                <div class="feature-info">
-                    <h3>Rigorously Vetted <br> Experts</h3>
-                    <p>We find, manage & keep training the best talents we can find.</p>
-                </div>
-                <div class="feature-visual">
-                    <div class="rating-badge">
-                        <img src="img/valeraotsiv.png" alt="Expert">
-                        
-                    </div>
-                    <div class="icon-bottom">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>
-                        </svg>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Card 3 -->
-            <div class="feature-card">
-                <div class="feature-info">
-                    <h3>Fully-Managed <br> Teams</h3>
-                    <p>Your dedicated PM matches you with the right team members.</p>
-                </div>
-            </div>
-
-            <!-- Card 4 -->
-            <div class="feature-card">
-                <div class="feature-info">
-                    <h3>Daily Progress <br> Reports</h3>
-                    <p>Stay in the loop on everything we worked on and completed for you.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-<section class="tools-section">
-    <div class="container">
-        <!-- Заголовок -->
-        <h2 class="tools-title">
-            Build Whatever You Want, <br>
-            With the Tools You Love
-        </h2>
-
-        <!-- Переключатель (Табы) -->
-        <div class="tabs-container">
-            <div class="tabs">
-                <button class="tab">Ecommerce Stores</button>
-                <button class="tab active">Websites</button>
-                <button class="tab">UI Designs</button>
-                <button class="tab">Funnels</button>
-                <button class="tab">Automations</button>
-                <button class="tab">Portal</button>
-            </div>
-        </div>
-
-        <!-- Облако иконок как одна картинка -->
-        <div class="tools-cloud">
-            <img src="img/IMAGE.png" alt="Tools Cloud" class="tools-img">
-        </div>
-    </div>
-</section>
-<section class="portfolio-section">
-    <!-- Блок отзыва (Lauren Gilmore) -->
-    <div class="testimonial-card">
-        <div class="testimonial-inner">
-            <img src="img/valeraX.png" alt="Lauren Gilmore" class="lauren-img">
-            <div class="testimonial-info">
-                <p class="quote-text">”We’re extremely happy with Growmodo. Our project manager has been exceptional. She’s always very prompt with replies and communicating how things are going.”</p>
-                <div class="author-credits">
-                    <span class="author-name">Lauren Gilmore</span>
-                    <span class="author-title">VP Media, Hyperfocal</span>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Заголовок и Слайдер -->
-    <div class="work-showcase">
-        <div class="work-top">
-            <h2 class="section-heading">Selected Work <br> From Our Talents</h2>
-            <button id="nextWork" class="slide-arrow">→</button>
-        </div>
-
-        <div class="slider-container">
-            <div class="slider-track" id="workSlider">
-                <!-- Слайд 1 (Твоя картинка) -->
-                <div class="work-slide active">
-                    <img src="img/kartinka1.png" alt="Work Sample 1">
-                </div>
-                <!-- Слайд 2 (Для примера) -->
-                <div class="work-slide">
-                    <img src="img/kartinka.png" alt="Work Sample 2">
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-<section class="physics-grid-section">
-    <div class="grid-header">
-        <h1>What You Get From Growmodo</h1>
-        <p>Meet your new team members minus the Recruiting, HR, Operations, and Admin work.</p>
-    </div>
-
-    <div class="grid-container" id="physicsGrid">
-        <!-- Ряд 1 -->
-        <div class="grid-item">
-            <h3>Scalable Workforce</h3>
-            <p>Add a new team member to your projects whenever you need more hands. We make sure the additional designer or developer will be briefed on your brand and work preferences upfront.</p>
-        </div>
-        <div class="grid-item">
-            <h3>Fully-Managed Team</h3>
-            <p>With more team members, there come more responsibilities, there can make your working day more complex. We take care of replacing staff dropouts, skill training, team happiness, and health benefits.</p>
-        </div>
-        <div class="grid-item">
-            <h3>Dedicated Project Manager</h3>
-            <p>To move projects to completion faster, you will need a person who knows your business and project requirements. Your PM briefs the talent and delivers the work.</p>
-        </div>
-
-        <!-- Ряд 2 -->
-        <div class="grid-item">
-            <h3>Flexible Skill-Matching</h3>
-            <p>Your projects and your needs for specific skills will change, but it takes too long to hire or train your in-house team members if you need to get things done fast.</p>
-        </div>
-        <div class="grid-item">
-            <h3>No Learning Curve</h3>
-            <p>We want to make delegating work feel as natural as possible to you. That’s why we manage all your tasks and projects within Asana and don’t let you learn a new platform.</p>
-        </div>
-        <div class="grid-item">
-            <h3>Quick Communication</h3>
-            <p>Send feedback or questions via text messages or screen-recording videos in a few minutes, so you don’t get stuck writing essay-long briefings.</p>
-        </div>
-
-        <!-- Ряд 3 -->
-        <div class="grid-item">
-            <h3>Trained for Efficiency</h3>
-            <p>We are passionate about constantly improving our processes and how our talents complete tasks. With checklists & guidelines based on best practices, we reduce errors and improve turnaround times.</p>
-        </div>
-        <div class="grid-item">
-            <h3>Predictable Pricing</h3>
-            <p>Forget salary negotiations and paid vacations. We even skip the setup and recruiting fees for you. You pay a fixed monthly rate for every additional talent without any long-term commitment.</p>
-        </div>
-        <div class="grid-item">
-            <h3>IP & Data Security</h3>
-            <p>Working with a global workforce requires an extra layer of protection. We use the necessary tools in the background to make sure your sites are safe against hackers and spam.</p>
-        </div>
-    </div>
-</section>
-<!-- Секция отзыва по центру -->
-<section class="testimonial-centered">
-    <div class="aurelien-box">
-        <img src="img/valera11.png" alt="Aurelien Amacker" class="aurelien-img-main">
-        <div class="aurelien-text">
-            <p class="main-quote">“Before finding Growmodo we were struggling to find good designers. With their service, we now have a dedicated team of designers that creates all our page designs, and the cost is very affordable.”</p>
-            <div class="aurelien-meta">
-                <strong>Aurelien Amacker</strong><br>
-                <span>CEO, Systeme</span>
-            </div>
-        </div>
-    </div>
-</section>
-
-<div class="as-seen-divider">As seen on:</div>
-
-<!-- Секция тегов с полосками -->
-<section class="tags-section">
-    <div class="tags-wrapper">
-        <span class="tag">Graphic Designer</span>
-        <span class="tag">Webflow Developer</span>
-        <span class="tag">No-Code Apps</span>
-        <span class="tag">UI Designs</span>
-        <span class="tag">Portals</span>
-        <span class="tag">Funnels</span>
-        <span class="tag">Shopify Developer</span>
-        <span class="tag">Automations</span>
-        <span class="tag">WordPress Developer</span>
-        <span class="tag">Websites</span>
-    </div>
-</section>
-<section class="blue-cta-section" id="parallaxBanner">
-    <div class="cta-content">
-        <!-- Аватарки команды -->
-        <div class="team-avatars">
-            <img src="img/mnogo_valer.png" alt="Our Team" class="team-img">
-        </div>
-
-        <h1>Scale Your Design & Dev Operations<br>Without The Complexity</h1>
-        
-        <p class="cta-subtext">Why would you chase random freelancers if you<br>could have your own creative dream team today?</p>
-
-        <div class="cta-buttons">
-            <a href="#" class="btn-black">Book a Discovery Call</a>
-            <a href="#" class="btn-white">Pricing Plans</a>
-        </div>
-    </div>
-</section>
-<footer class="main-footer">
-    <div class="footer-top">
-        <h2 class="footer-logo">Recruiting & Delivery Platform<br>for Top Remote Talent</h2>
-        <a href="#" class="footer-cta-btn">Book a Discovery Call</a>
-    </div>
-
-    <div class="footer-grid">
-        <div class="footer-column">
-            <h4>Quick Links</h4>
-            <ul>
-                <li><a href="#">Talents</a></li>
-                <li><a href="#">Showcase</a></li>
-                <li><a href="#">Pricing</a></li>
-                <li><a href="#">Careers</a></li>
-            </ul>
-        </div>
-        <div class="footer-column">
-            <h4>Resources</h4>
-            <ul>
-                <li><a href="#">Guides</a></li>
-                <li><a href="#">Products</a></li>
-                <li><a href="#">Scope of work</a></li>
-            </ul>
-        </div>
-        <div class="footer-column">
-            <h4>Follow Us</h4>
-            <ul class="social-links">
-                <li><a href="#"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
-                <li><a href="#"><i class="fab fa-facebook"></i> Facebook</a></li>
-                <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
-                <li><a href="#"><i class="fab fa-twitter"></i> Twitter</a></li>
-            </ul>
-        </div>
-    </div>
-
-    <div class="footer-bottom">
-        <p>© 2022 Growmodo. All Rights Reserved.</p>
-        <div class="legal-links">
-            <a href="#">Terms & Conditions</a>
-            <a href="#">Privacy Policy</a>
-            <a href="#">Cookie Policy</a>
-            <a href="#">Data Preferences</a>
-            <a href="#">Imprint</a>
-        </div>
-    </div>
-</footer>
-<script src="js/script.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
